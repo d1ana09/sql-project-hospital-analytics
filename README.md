@@ -84,7 +84,7 @@ Field-level definitions for every column are in `data/data_dictionary.csv`.
 
 ![Top 10 most frequent procedures](screenshots/5.jpg)
 
-**6. The highest-cost procedures, by contrast, were rare but expensive:** ICU admission averaged **$206,260** per occurrence (only 5 times), followed by coronary artery bypass grafting (~$47,086, 9 times) and lumpectomy of breast (~$29,353, 5 times). Hemodialysis stood out as both high-cost ($29,300 average) *and* frequent (27 occurrences) — a strong signal of a small group of chronic dialysis patients driving recurring high-cost utilization.
+**6. The highest-cost procedures, by contrast, were rare but expensive:** ICU admission averaged **$206,260** per occurrence (only 5 times), followed by coronary artery bypass grafting ($47,086, 9 times) and lumpectomy of breast ($29,353, 5 times). Hemodialysis stood out as both high-cost ($29,300 average) *and* frequent (27 occurrences) — a strong signal of a small group of chronic dialysis patients driving recurring high-cost utilization.
 
 ![Top 10 procedures by average cost](screenshots/6.jpg)
 
